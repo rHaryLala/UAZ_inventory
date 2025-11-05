@@ -1,0 +1,16 @@
+{
+    "name": "raben/inventaire_app-main",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Raben\\InventaireAppMain\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "rHarylala",
+            "email": "rabenamana.h@zurcher.edu.mg"
+        }
+    ],
+    "require": {}
+}
